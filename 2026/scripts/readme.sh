@@ -5,7 +5,7 @@ cargo build --release
 cat > README.md <<EOF
 # Advent of Code 2026
 
-These are my solutions for the 2025 Advent of Code (AoC). They are written in Rust. Goals are
+These are my solutions for the 2026 Advent of Code (AoC). They are written in Rust. Goals are
 readable code, clean algorithms and decent runtimes.
 
 ## Hardware

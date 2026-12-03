@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-These are my solutions for the 2025 Advent of Code (AoC). They are written in Rust. Goals are
+These are my solutions for the 2026 Advent of Code (AoC). They are written in Rust. Goals are
 readable code, clean algorithms and decent runtimes.
 
 ## Hardware
@@ -31,8 +31,9 @@ I tend to rely on minimal external libraries though do have a few standard ones 
 
 | Command | Mean [ms] | Min [ms] | Max [ms] |
 |:---|---:|---:|---:|
-| `target/release/p01` | 1.2 ± 0.6 | 0.4 | 2.3 |
-| `target/release/p02` | 1.4 ± 0.7 | 0.6 | 2.4 |
+| `target/release/p01` | 1.3 ± 0.4 | 0.7 | 1.9 |
+| `target/release/p02` | 1.2 ± 0.7 | 0.5 | 2.3 |
+| `target/release/p03` | 21.4 ± 0.9 | 20.4 | 23.4 |
 
 ## Lines of Code
 
@@ -40,5 +41,6 @@ I tend to rely on minimal external libraries though do have a few standard ones 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 18 | 25 | 0 | 0 | 0 | src/bin/p01.rs | 31 | 74 |
 | 13 | 23 | 0 | 0 | 0 | src/bin/p02.rs | 15 | 51 |
-| 31 | 48 | 0 | 0 | 0 | TOTAL | 46 | 125 |
+| 27 | 49 | 3 | 0 | 0 | src/bin/p03.rs | 30 | 109 |
+| 58 | 97 | 3 | 0 | 0 | TOTAL | 76 | 234 |
 
