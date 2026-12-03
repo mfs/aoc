@@ -31,9 +31,9 @@ I tend to rely on minimal external libraries though do have a few standard ones 
 
 | Command | Mean [ms] | Min [ms] | Max [ms] |
 |:---|---:|---:|---:|
-| `target/release/p01` | 1.3 ± 0.4 | 0.7 | 1.9 |
-| `target/release/p02` | 1.2 ± 0.7 | 0.5 | 2.3 |
-| `target/release/p03` | 21.4 ± 0.9 | 20.4 | 23.4 |
+| `target/release/p01` | 0.2 ± 0.0 | 0.2 | 0.3 |
+| `target/release/p02` | 0.2 ± 0.0 | 0.2 | 0.3 |
+| `target/release/p03` | 16.7 ± 5.0 | 13.7 | 30.3 |
 
 ## Lines of Code
 
@@ -41,6 +41,6 @@ I tend to rely on minimal external libraries though do have a few standard ones 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 18 | 25 | 0 | 0 | 0 | src/bin/p01.rs | 31 | 74 |
 | 13 | 23 | 0 | 0 | 0 | src/bin/p02.rs | 15 | 51 |
-| 27 | 49 | 3 | 0 | 0 | src/bin/p03.rs | 30 | 109 |
-| 58 | 97 | 3 | 0 | 0 | TOTAL | 76 | 234 |
+| 27 | 51 | 1 | 0 | 0 | src/bin/p03.rs | 30 | 109 |
+| 58 | 99 | 1 | 0 | 0 | TOTAL | 76 | 234 |
 

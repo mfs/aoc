@@ -7,16 +7,19 @@ type Trees = HashSet<(usize, usize)>;
 fn main() -> Result<()> {
     let input = include_str!("../../input/p03.txt");
 
-    let trees = parse(input);
+    let (trees, w, h) = parse(input);
 
-    println!("Part 1: {}", part1(&trees));
+    println!("Part 1: {}", part1(&trees, w, h));
     println!("Part 2: {}", part2(&trees));
 
     Ok(())
 }
 
-fn parse(input: &str) -> Trees {
+fn parse(input: &str) -> (Trees, usize, usize) {
     let mut trees = HashSet::new();
+
+    let mut width = 0;
+    let mut height = 0;
 
     for (y, line) in input.lines().enumerate() {
         for (x, c) in line.chars().enumerate() {
@@ -24,21 +27,20 @@ fn parse(input: &str) -> Trees {
                 trees.insert((x, y));
             }
         }
+        width = width.max(line.len());
+        height = y + 1;
     }
 
-    trees
+    (trees, width, height)
 }
 
-fn part1(trees: &Trees) -> u64 {
+fn part1(trees: &Trees, w: usize, h: usize) -> u64 {
     let mut count = 0;
 
     for (x0, y0) in trees {
-        for (x1, y1) in trees {
-            // (x0, y0) is top left, filter (x1, y1) to bottom right
-            if x1 <= x0 || y1 <= y0 { continue; }
-            if x1 - x0 != y1 - y0 { continue; }
-
-            if trees.contains(&(*x0, *y1)) && trees.contains(&(*x1, *y0)) {
+        let sq = std::cmp::min(w - x0, h - y0);
+        for d in 1..sq {
+            if trees.contains(&(*x0 + d, *y0)) && trees.contains(&(*x0, *y0 + d)) && trees.contains(&(*x0 + d, *y0 + d)) {
                 count += 1;
             }
         }
@@ -80,9 +82,9 @@ mod tests {
 .....
 #.#.#";
 
-        let t = parse(input);
+        let (t, w, h) = parse(input);
 
-        assert_eq!(part1(&t), 5);
+        assert_eq!(part1(&t, w, h), 5);
 
         Ok(())
     }
@@ -98,7 +100,7 @@ mod tests {
 #######
 #######";
 
-        let t = parse(input);
+        let (t, _, _) = parse(input);
 
         assert_eq!(part2(&t), 196);
 
