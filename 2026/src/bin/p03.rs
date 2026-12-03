@@ -34,6 +34,7 @@ fn part1(trees: &Trees) -> u64 {
 
     for (x0, y0) in trees {
         for (x1, y1) in trees {
+            // (x0, y0) is top left, filter (x1, y1) to bottom right
             if x1 <= x0 || y1 <= y0 { continue; }
             if x1 - x0 != y1 - y0 { continue; }
 
