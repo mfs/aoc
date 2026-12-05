@@ -25,6 +25,7 @@ Hardware I'm using:
 
 I tend to rely on minimal external libraries though do have a few standard ones I use.
 
+- [divan](https://crates.io/crates/divan/) (benchmarking)
 - [regex](https://crates.io/crates/regex)
 - [itertools](https://crates.io/crates/itertools)
 - [phf](https://crates.io/crates/phf) (perfect hash functions for static data)
