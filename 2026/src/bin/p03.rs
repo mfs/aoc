@@ -2,7 +2,7 @@ use std::collections::HashSet;
 
 type Result<T, E = Box<dyn std::error::Error>> = std::result::Result<T, E>;
 
-type Trees = HashSet<(usize, usize)>;
+pub type Trees = HashSet<(usize, usize)>;
 
 fn main() -> Result<()> {
     let input = include_str!("../../input/p03.txt");
@@ -15,7 +15,7 @@ fn main() -> Result<()> {
     Ok(())
 }
 
-fn parse(input: &str) -> (Trees, usize, usize) {
+pub fn parse(input: &str) -> (Trees, usize, usize) {
     let mut trees = HashSet::new();
 
     let mut width = 0;
@@ -34,7 +34,7 @@ fn parse(input: &str) -> (Trees, usize, usize) {
     (trees, width, height)
 }
 
-fn part1(trees: &Trees, w: usize, h: usize) -> u64 {
+pub fn part1(trees: &Trees, w: usize, h: usize) -> u64 {
     let mut count = 0;
 
     for (x0, y0) in trees {
@@ -49,7 +49,7 @@ fn part1(trees: &Trees, w: usize, h: usize) -> u64 {
     count
 }
 
-fn part2(trees: &Trees) -> u64 {
+pub fn part2(trees: &Trees) -> u64 {
     let mut count = 0;
 
     for (x0, y0) in trees {

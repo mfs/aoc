@@ -8,3 +8,6 @@ README.md:
 	cargo test --bin $*
 
 .PHONY: README.md
+
+%-bench:
+	cargo bench --bench $*

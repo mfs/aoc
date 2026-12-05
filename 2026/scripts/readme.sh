@@ -34,6 +34,8 @@ I tend to rely on minimal external libraries though do have a few standard ones 
 
 ## Benchmarks
 
+### Whole program (hyperfine)
+
 EOF
 
 TARGETS=$(basename -a target/release/p??)
@@ -45,7 +47,12 @@ cat hf.md | sed 's/[^|]*|$//g' >> README.md
 rm hf.md
 echo >> README.md
 
+echo "### Per function (divan)" >> README.md
+echo >> README.md
+scripts/bench-md.sh >> README.md
+echo >> README.md
+
 echo "## Lines of Code" >> README.md
 echo >> README.md
-rustloc --exclude src/bin/template.rs --by-file --output csv | mlr --icsv --omd >> README.md
+rustloc --exclude "benches/**" --exclude src/bin/template.rs --by-file --output csv | mlr --icsv --omd >> README.md
 echo >> README.md

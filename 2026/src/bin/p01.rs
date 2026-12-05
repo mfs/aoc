@@ -2,7 +2,7 @@ use std::collections::HashMap;
 
 type Result<T, E = Box<dyn std::error::Error>> = std::result::Result<T, E>;
 
-type Ids = Vec<u64>;
+pub type Ids = Vec<u64>;
 
 fn main() -> Result<()> {
     let input = include_str!("../../input/p01.txt");
@@ -17,11 +17,11 @@ fn main() -> Result<()> {
     Ok(())
 }
 
-fn parse(input: &str) -> Result<Ids> {
+pub fn parse(input: &str) -> Result<Ids> {
     Ok(input.lines().map(str::parse).collect::<Result<_, _>>()?)
 }
 
-fn solve(ids: &[u64]) -> (u64, u64) {
+pub fn solve(ids: &[u64]) -> (u64, u64) {
     let mut counts: HashMap<u64, u64> = HashMap::new();
 
     for &n in ids {

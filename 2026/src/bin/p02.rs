@@ -11,11 +11,11 @@ fn main() -> Result<()> {
     Ok(())
 }
 
-fn parse(input: &str) -> Vec<char> {
+pub fn parse(input: &str) -> Vec<char> {
     input.trim().chars().collect()
 }
 
-fn part1(program: &[char]) -> usize {
+pub fn part1(program: &[char]) -> usize {
     let mut waypoints = "roygbv".chars().cycle().skip(1);
 
     program
@@ -24,7 +24,7 @@ fn part1(program: &[char]) -> usize {
         .sum()
 }
 
-fn part2(program: &[char]) -> usize {
+pub fn part2(program: &[char]) -> usize {
     let mut program = program.to_vec();
 
     program.sort_unstable_by_key(|&c| "rvbgyo".find(c));
