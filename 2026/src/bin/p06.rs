@@ -93,8 +93,8 @@ pub fn solve(grid: &Grid) -> (u32, String) {
     let mut id_2026 = (0, 0);
 
     for i in 0..8 {
-        for y in 0..41 {
-            for x in 0..41 {
+        for y in 0..d {
+            for x in 0..d {
                 match cur[y][x] {
                     1 => id_1 = (x, y),
                     2 => id_2 = (x, y),
