@@ -36,3 +36,7 @@ harness = false
 [[bench]]
 name = "p07"
 harness = false
+
+[[bench]]
+name = "p08"
+harness = false

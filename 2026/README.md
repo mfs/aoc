@@ -34,37 +34,41 @@ I tend to rely on minimal external libraries though do have a few standard ones 
 
 | Command | Mean [ms] | Min [ms] | Max [ms] |
 |:---|---:|---:|---:|
-| `target/release/p01` | 0.3 ± 0.1 | 0.2 | 0.6 |
-| `target/release/p02` | 0.2 ± 0.1 | 0.2 | 0.4 |
-| `target/release/p03` | 14.6 ± 0.5 | 13.9 | 15.6 |
-| `target/release/p04` | 0.8 ± 0.2 | 0.7 | 1.3 |
-| `target/release/p05` | 1.5 ± 0.2 | 1.3 | 1.8 |
-| `target/release/p06` | 0.7 ± 0.1 | 0.6 | 0.9 |
-| `target/release/p07` | 9.9 ± 0.4 | 9.3 | 10.5 |
+| `target/release/p01` | 0.3 ± 0.1 | 0.2 | 0.5 |
+| `target/release/p02` | 0.4 ± 0.1 | 0.3 | 0.6 |
+| `target/release/p03` | 14.3 ± 0.5 | 13.1 | 15.0 |
+| `target/release/p04` | 0.8 ± 0.1 | 0.7 | 1.0 |
+| `target/release/p05` | 1.6 ± 0.3 | 1.4 | 2.3 |
+| `target/release/p06` | 0.7 ± 0.1 | 0.6 | 1.0 |
+| `target/release/p07` | 9.8 ± 0.3 | 9.4 | 10.3 |
+| `target/release/p08` | 0.3 ± 0.1 | 0.2 | 0.5 |
 
 ### Per function (divan)
 
 | Day | Bench | Fastest | Slowest | Median | Mean |
 |:---|:---|---:|---:|---:|---:|
-| p01 | parse | 18.86 µs | 25.49 µs | 20.58 µs | 20.56 µs |
-| p01 | solve | 32.65 µs | 40.91 µs | 33.84 µs | 34.05 µs |
-| p02 | parse | 556.8 ns | 1.867 µs | 579.8 ns | 603.3 ns |
-| p02 | part1 | 3.656 µs | 9.96 µs | 3.784 µs | 3.925 µs |
-| p02 | part2 | 45.99 µs | 82.01 µs | 47.39 µs | 48.19 µs |
-| p03 | parse | 64.84 µs | 138.4 µs | 67.44 µs | 73.39 µs |
-| p03 | part1 | 982 µs | 1.644 ms | 992.9 µs | 1.053 ms |
-| p03 | part2 | 13.7 ms | 14.9 ms | 14.42 ms | 14.35 ms |
-| p04 | part1 | 266.8 µs | 341.5 µs | 292.5 µs | 290.2 µs |
-| p04 | part2 | 123.3 µs | 206.5 µs | 126.1 µs | 128.5 µs |
-| p05 | parse | 218.5 ns | 268 ns | 228.4 ns | 228.9 ns |
-| p05 | part1 | 3.677 µs | 7.793 µs | 4.078 µs | 4.161 µs |
-| p05 | part2 | 1.151 ms | 1.521 ms | 1.248 ms | 1.253 ms |
-| p06 | make_grid | 95.83 µs | 148.7 µs | 103.2 µs | 103.8 µs |
-| p06 | parse | 202.3 µs | 301.8 µs | 219.7 µs | 219.8 µs |
-| p06 | solve | 22.33 µs | 39.66 µs | 22.93 µs | 24.08 µs |
-| p07 | parse | 168.4 µs | 218.6 µs | 182.4 µs | 182.8 µs |
-| p07 | part1 | 24.82 µs | 45.49 µs | 25.52 µs | 26.24 µs |
-| p07 | part2 | 7.465 ms | 8.506 ms | 7.847 ms | 7.871 ms |
+| p01 | parse | 18.98 µs | 24.02 µs | 21.18 µs | 20.94 µs |
+| p01 | solve | 31.87 µs | 65.36 µs | 34.11 µs | 35.72 µs |
+| p02 | parse | 556.8 ns | 2.567 µs | 575.8 ns | 613.7 ns |
+| p02 | part1 | 4.066 µs | 10.09 µs | 4.093 µs | 4.185 µs |
+| p02 | part2 | 45.33 µs | 84.67 µs | 46.39 µs | 47.06 µs |
+| p03 | parse | 63.03 µs | 96.64 µs | 64.43 µs | 65.48 µs |
+| p03 | part1 | 968.6 µs | 1.13 ms | 977.1 µs | 985.5 µs |
+| p03 | part2 | 14.19 ms | 15.25 ms | 14.51 ms | 14.52 ms |
+| p04 | part1 | 273.7 µs | 407.8 µs | 298.3 µs | 302.2 µs |
+| p04 | part2 | 123.1 µs | 211.4 µs | 125.2 µs | 128.8 µs |
+| p05 | parse | 240.8 ns | 1.268 µs | 260.8 ns | 287.9 ns |
+| p05 | part1 | 4.144 µs | 8.151 µs | 4.483 µs | 4.531 µs |
+| p05 | part2 | 1.229 ms | 1.353 ms | 1.247 ms | 1.255 ms |
+| p06 | make_grid | 98.14 µs | 112.2 µs | 101.6 µs | 102.1 µs |
+| p06 | parse | 217.2 µs | 242 µs | 221.6 µs | 222.6 µs |
+| p06 | solve | 5.852 µs | 9.248 µs | 6.035 µs | 6.088 µs |
+| p07 | parse | 180.7 µs | 245.5 µs | 187.3 µs | 188.5 µs |
+| p07 | part1 | 24.79 µs | 45.38 µs | 25.48 µs | 26.6 µs |
+| p07 | part2 | 7.784 ms | 8.51 ms | 7.844 ms | 7.887 ms |
+| p08 | parse | 50.64 ns | 63.58 ns | 51.86 ns | 52.15 ns |
+| p08 | part1 | 325.1 ns | 500.1 ns | 342.1 ns | 366.1 ns |
+| p08 | part2 | 1.178 µs | 1.654 µs | 1.187 µs | 1.2 µs |
 
 ## Lines of Code
 
@@ -77,5 +81,6 @@ I tend to rely on minimal external libraries though do have a few standard ones 
 | 26 | 95 | 3 | 0 | 0 | src/bin/p05.rs | 12 | 136 |
 | 30 | 93 | 8 | 0 | 0 | src/bin/p06.rs | 0 | 131 |
 | 43 | 157 | 22 | 0 | 0 | src/bin/p07.rs | 20 | 242 |
-| 176 | 478 | 35 | 0 | 0 | TOTAL | 144 | 833 |
+| 23 | 49 | 10 | 0 | 0 | src/bin/p08.rs | 15 | 97 |
+| 199 | 527 | 45 | 0 | 0 | TOTAL | 159 | 930 |
 
