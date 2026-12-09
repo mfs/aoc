@@ -34,41 +34,45 @@ I tend to rely on minimal external libraries though do have a few standard ones 
 
 | Command | Mean [ms] | Min [ms] | Max [ms] |
 |:---|---:|---:|---:|
-| `target/release/p01` | 0.3 ± 0.1 | 0.2 | 0.5 |
-| `target/release/p02` | 0.4 ± 0.1 | 0.3 | 0.6 |
-| `target/release/p03` | 14.3 ± 0.5 | 13.1 | 15.0 |
-| `target/release/p04` | 0.8 ± 0.1 | 0.7 | 1.0 |
-| `target/release/p05` | 1.6 ± 0.3 | 1.4 | 2.3 |
-| `target/release/p06` | 0.7 ± 0.1 | 0.6 | 1.0 |
-| `target/release/p07` | 9.8 ± 0.3 | 9.4 | 10.3 |
-| `target/release/p08` | 0.3 ± 0.1 | 0.2 | 0.5 |
+| `target/release/p01` | 0.3 ± 0.1 | 0.2 | 0.4 |
+| `target/release/p02` | 0.4 ± 0.2 | 0.3 | 0.9 |
+| `target/release/p03` | 14.2 ± 0.7 | 13.6 | 16.0 |
+| `target/release/p04` | 0.8 ± 0.0 | 0.7 | 0.8 |
+| `target/release/p05` | 1.5 ± 0.1 | 1.4 | 1.7 |
+| `target/release/p06` | 0.7 ± 0.1 | 0.6 | 0.8 |
+| `target/release/p07` | 9.8 ± 0.3 | 9.4 | 10.2 |
+| `target/release/p08` | 0.2 ± 0.0 | 0.2 | 0.3 |
+| `target/release/p09` | 23.6 ± 1.5 | 22.9 | 27.9 |
 
 ### Per function (divan)
 
 | Day | Bench | Fastest | Slowest | Median | Mean |
 |:---|:---|---:|---:|---:|---:|
-| p01 | parse | 18.98 µs | 24.02 µs | 21.18 µs | 20.94 µs |
-| p01 | solve | 31.87 µs | 65.36 µs | 34.11 µs | 35.72 µs |
-| p02 | parse | 556.8 ns | 2.567 µs | 575.8 ns | 613.7 ns |
-| p02 | part1 | 4.066 µs | 10.09 µs | 4.093 µs | 4.185 µs |
-| p02 | part2 | 45.33 µs | 84.67 µs | 46.39 µs | 47.06 µs |
-| p03 | parse | 63.03 µs | 96.64 µs | 64.43 µs | 65.48 µs |
-| p03 | part1 | 968.6 µs | 1.13 ms | 977.1 µs | 985.5 µs |
-| p03 | part2 | 14.19 ms | 15.25 ms | 14.51 ms | 14.52 ms |
-| p04 | part1 | 273.7 µs | 407.8 µs | 298.3 µs | 302.2 µs |
-| p04 | part2 | 123.1 µs | 211.4 µs | 125.2 µs | 128.8 µs |
-| p05 | parse | 240.8 ns | 1.268 µs | 260.8 ns | 287.9 ns |
-| p05 | part1 | 4.144 µs | 8.151 µs | 4.483 µs | 4.531 µs |
-| p05 | part2 | 1.229 ms | 1.353 ms | 1.247 ms | 1.255 ms |
-| p06 | make_grid | 98.14 µs | 112.2 µs | 101.6 µs | 102.1 µs |
-| p06 | parse | 217.2 µs | 242 µs | 221.6 µs | 222.6 µs |
-| p06 | solve | 5.852 µs | 9.248 µs | 6.035 µs | 6.088 µs |
-| p07 | parse | 180.7 µs | 245.5 µs | 187.3 µs | 188.5 µs |
-| p07 | part1 | 24.79 µs | 45.38 µs | 25.48 µs | 26.6 µs |
-| p07 | part2 | 7.784 ms | 8.51 ms | 7.844 ms | 7.887 ms |
-| p08 | parse | 50.64 ns | 63.58 ns | 51.86 ns | 52.15 ns |
-| p08 | part1 | 325.1 ns | 500.1 ns | 342.1 ns | 366.1 ns |
-| p08 | part2 | 1.178 µs | 1.654 µs | 1.187 µs | 1.2 µs |
+| p01 | parse | 18.6 µs | 42.63 µs | 20.44 µs | 20.78 µs |
+| p01 | solve | 31.84 µs | 41.08 µs | 34.02 µs | 34.28 µs |
+| p02 | parse | 516.8 ns | 1.875 µs | 534.8 ns | 555.1 ns |
+| p02 | part1 | 3.841 µs | 9.715 µs | 3.859 µs | 3.956 µs |
+| p02 | part2 | 42.87 µs | 54.28 µs | 46.55 µs | 46.44 µs |
+| p03 | parse | 58.41 µs | 78.31 µs | 60.48 µs | 61.59 µs |
+| p03 | part1 | 948.9 µs | 1.986 ms | 1.015 ms | 1.023 ms |
+| p03 | part2 | 13.84 ms | 15.04 ms | 14.65 ms | 14.63 ms |
+| p04 | part1 | 289 µs | 343 µs | 296.3 µs | 297.9 µs |
+| p04 | part2 | 123.9 µs | 218.2 µs | 126 µs | 128.6 µs |
+| p05 | parse | 227.3 ns | 345.6 ns | 239.1 ns | 241.1 ns |
+| p05 | part1 | 3.804 µs | 7.563 µs | 4.057 µs | 4.109 µs |
+| p05 | part2 | 1.143 ms | 1.296 ms | 1.245 ms | 1.24 ms |
+| p06 | make_grid | 97.66 µs | 115.3 µs | 101.7 µs | 102.2 µs |
+| p06 | parse | 217.3 µs | 243.9 µs | 221.8 µs | 222.5 µs |
+| p06 | solve | 27.59 µs | 35.14 µs | 28.29 µs | 28.49 µs |
+| p07 | parse | 179.7 µs | 234.7 µs | 187.1 µs | 188.7 µs |
+| p07 | part1 | 24.93 µs | 72.82 µs | 25.48 µs | 26.72 µs |
+| p07 | part2 | 7.751 ms | 8.463 ms | 7.876 ms | 7.9 ms |
+| p08 | parse | 50.76 ns | 64.73 ns | 51.7 ns | 51.93 ns |
+| p08 | part1 | 321.8 ns | 391.6 ns | 331.7 ns | 333.8 ns |
+| p08 | part2 | 1.175 µs | 1.559 µs | 1.186 µs | 1.198 µs |
+| p09 | parse | 21.24 µs | 41.09 µs | 23.47 µs | 24.32 µs |
+| p09 | part1 | 1.584 ms | 1.805 ms | 1.65 ms | 1.652 ms |
+| p09 | part2 | 19.67 ms | 21.33 ms | 21.01 ms | 20.79 ms |
 
 ## Lines of Code
 
@@ -82,5 +86,6 @@ I tend to rely on minimal external libraries though do have a few standard ones 
 | 30 | 93 | 8 | 0 | 0 | src/bin/p06.rs | 0 | 131 |
 | 43 | 157 | 22 | 0 | 0 | src/bin/p07.rs | 20 | 242 |
 | 23 | 49 | 10 | 0 | 0 | src/bin/p08.rs | 15 | 97 |
-| 199 | 527 | 45 | 0 | 0 | TOTAL | 159 | 930 |
+| 41 | 169 | 16 | 0 | 0 | src/bin/p09.rs | 18 | 244 |
+| 240 | 696 | 61 | 0 | 0 | TOTAL | 177 | 1174 |
 
